@@ -9,7 +9,7 @@ import { ChecklistContext } from '~/store/checklist-context';
 export default component$(() => {
 
   const data = useContext(ChecklistContext);
-  const sections = Array.isArray(data?.value) ? data.value : [];
+  const sections = Array.isArray(data.value) ? data.value : [];
 
   const { theme, setTheme } = useTheme();
 

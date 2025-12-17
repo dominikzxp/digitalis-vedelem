@@ -299,7 +299,7 @@ export default component$((props: { section: Section }) => {
               </td>
               <td>
                 <div class={`badge gap-2 badge-${badgeColor}`}>
-                  {item.priority === 'essential' ? 'Alapvető' : item.priority === 'optional' ? 'Opcionális' : item.priority === 'advanced' ? 'Haladó' : item.priority}
+                  {item.priority === 'essential' ? 'Alapvető' : item.priority === 'optional' ? 'Opcionális' : 'Haladó'}
                 </div>
               </td>
               <td class={styles.checklistItemDescription} dangerouslySetInnerHTML={parseMarkdown(item.details)}></td>

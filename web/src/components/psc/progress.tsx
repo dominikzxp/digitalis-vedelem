@@ -16,7 +16,7 @@ export default component$(() => {
 
   // All checklist data, from store
   const checklists = useContext(ChecklistContext);
-  const sections = Array.isArray(checklists?.value) ? checklists.value : [];
+  const sections = Array.isArray(checklists.value) ? checklists.value : [];
   // Completed items, from local storage
   const [checkedItems] = useLocalStorage('PSC_PROGRESS', {});
   // Ignored items, from local storage

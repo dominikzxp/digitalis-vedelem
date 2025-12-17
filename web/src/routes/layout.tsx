@@ -5,7 +5,6 @@ import jsyaml from "js-yaml";
 import Navbar from "~/components/furniture/nav";
 import Footer from "~/components/furniture/footer";
 import { ChecklistContext } from "~/store/checklist-context";
-import type { Sections } from "~/types/PSC";
 
 export const useChecklists = routeLoader$(async () => {
   const remoteUrl = 'https://raw.githubusercontent.com/dominikzxpalt/vigilant-garbanzo/refs/heads/main/digitalis-vedelem.yml';
