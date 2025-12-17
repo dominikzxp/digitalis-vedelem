@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json.schemastore.org/web-manifest-combined.json",
+  "name": "digitalis-vedelem",
+  "short_name": "Digitális Védelem",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#5616c6",
+  "description": "Személyes biztonsági ellenőrzőlista"
+}

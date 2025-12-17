@@ -1,0 +1,1461 @@
+- title: Hitelesítés
+  slug: authentication
+  description: Online fiókbejelentkezési adatok védelme
+  icon: password
+  color: yellow
+  intro: >-
+    Az adatvédelmi incidensek nagy része gyenge vagy újrahasznált jelszavakból fakad. Használj hosszú, erős,
+    egyedi jelszavakat, tárold őket jelszókezelőben, kapcsold be a kétlépcsős azonosítást, és figyeld a
+    kiszivárgásokat.
+  checklist:
+  - point: Használj erős jelszót
+    priority: Essential
+    details: >-
+      Kerüld a rövid, szótári szavas jelszavakat. A legjobb egy 12+ karakteres jelszómondat vagy véletlen
+      jelszó jelszógenerátorral.
+  - point: Ne használd újra a jelszavakat
+    priority: Essential
+    details: >-
+      Egyetlen szivárgás után a támadók automatizáltan próbálkoznak más fiókjaidban is. Minden szolgáltatáshoz
+      legyen külön jelszó.
+  - point: Használj biztonságos jelszókezelőt
+    priority: Essential
+    details: >-
+      Több száz erős, egyedi jelszót megjegyezni nem reális. A jelszókezelő generál, tárol és automatikusan kitölt.
+      Egyetlen erős mesterjelszót kell megjegyezned.
+  - point: Kerüld a jelszómegosztást
+    priority: Essential
+    details: >-
+      Megosztás növeli a kompromittálódás kockázatát. Ha muszáj, használd a jelszókezelő megosztási funkcióját.
+  - point: Kapcsold be a kétlépcsős azonosítást
+    priority: Essential
+    details: >-
+      A jelszó mellé szükség van egy második tényezőre (app-kód vagy hardverkulcs), így jelszólopás esetén sem
+      lépnek be.
+  - point: Őrizd meg a tartalékkódokat
+    priority: Essential
+    details: >-
+      A 2FA-hoz kapott tartalékkódokat tartsd papíron vagy titkosított/offline tárolón, a jelszókezelőtől külön.
+  - point: Iratkozz fel szivárgási értesítésekre
+    priority: Optional
+    details: >-
+      Használj Monitor/Have I Been Pwned/DeHashed értesítést, hogy kiszivárgott e-mail esetén gyorsan jelszót
+      cserélhess.
+  - point: Takard a jelszót/PIN-t
+    priority: Optional
+    details: >-
+      Nyilvános helyen gépeléskor takard a billentyűzetet, ne lásd kamera vagy váll fölötti szem.
+  - point: Időnként frissítsd a kritikus jelszavakat
+    priority: Optional
+    details: >-
+      Erős, egyedi jelszavaknál elég ritkán (évente) cserélni; kötelező gyakori csere gyengébb jelszavakhoz vezet.
+  - point: Ne ments jelszót böngészőbe
+    priority: Optional
+    details: >-
+      Használj dedikált jelszókezelőt; a böngészőmentés könnyebben kiolvasható.
+  - point: Ne lépj be idegen eszközön
+    priority: Optional
+    details: >-
+      Nem tudod, tiszta-e. Ha muszáj, használj inkognitót, hogy ne mentse a sütiket/előzményeket.
+  - point: Kerüld a jelszó-emlékeztetőket
+    priority: Optional
+    details: >-
+      Ha kötelező, adj véletlen választ, és írd a jelszókezelőbe.
+  - point: Biztonsági kérdésekre ne válaszolj igazat
+    priority: Optional
+    details: >-
+      Kitalálható adatok helyett adj fiktív választ, és tárold a jelszókezelőben.
+  - point: Ne használj 4-jegyű PIN-t
+    priority: Optional
+    details: >-
+      Rövid PIN könnyen törhető; használj hosszabb PIN-t vagy jelszót.
+  - point: Kerüld az SMS-alapú 2FA-t
+    priority: Optional
+    details: >-
+      Válassz appos kódot vagy hardverkulcsot; az SMS sebezhető (SIM-csere, lehallgatás).
+  - point: Ne a jelszókezelő generálja az OTP-t
+    priority: Advanced
+    details: >-
+      A jelszókezelő és a 2FA ugyanazon az eszközön egyetlen hibapont. Használj külön hitelesítő appot.
+  - point: Kerüld az arcfelismeréses feloldást
+    priority: Advanced
+    details: >-
+      Arc alapján több módszerrel megkerülhető; az arcod nem titok.
+  - point: Figyelj a keyloggerekre
+    priority: Advanced
+    details: >-
+      Ellenőrizd a billentyű-USB csatlakozást, nincs-e hardveres keylogger; az autokitöltés/clipboard ellen véd.
+  - point: Használj hardverkulcsot
+    priority: Advanced
+    details: >-
+      U2F/FIDO2 kulcs (USB/NFC) phishingálló és erős 2FA; tartsd biztonságban.
+  - point: Fontold meg offline jelszókezelőt
+    priority: Advanced
+    details: >-
+      KeePass-alapú megoldások teljes kontrollt adnak, de mentésről neked kell gondoskodnod.
+  - point: Használj egyedi felhasználóneveket
+    priority: Advanced
+    details: >-
+      Egyedi felhasználónév/email/telefonszám nehezíti a támadást; alias szolgáltatók és VOIP számok segítenek.
+  softwareLinks:
+  - title: Jelszókezelők
+    url: https://awesome-privacy.xyz/essentials/password-managers
+  - title: Kétlépcsős hitelesítés
+    url: https://awesome-privacy.xyz/essentials/2-factor-authentication
+
+- title: Böngészés
+  slug: web-browsing
+  description: Követés, cenzúra és adatgyűjtés elkerülése online
+  icon: browser
+  intro: >-
+    A legtöbb oldal követ valamivel (cookie vagy fingerprint). Az adatok értékesek cégeknek és kormányoknak, a
+    szivárgások gyakoriak. Az alábbi lépések segítenek csökkenteni a követést.
+  checklist:
+  - point: Blokkold a hirdetéseket
+    priority: Essential
+    details: >-
+      uBlock Origin vagy hasonló blokkolja a trackereket, gyorsítja a betöltést és tisztább élményt ad.
+
+  - point: Ellenőrizd a webhely legitimitását
+    priority: Basic
+    details: >-
+      Bejelentkezés előtt nézd az URL-t, gyanús jeleknél ellenőrizd VirusTotal/Safe Browsing eszközzel.
+
+  - point: Figyelj a böngésző-malware-re
+    priority: Basic
+    details: >-
+      Jelek: megváltozott kereső, toolbarok, sok hirdetés, lassulás. Ne kattints gyanús felugrókra, tartsd tisztán.
+
+  - point: Használj magánszférát tisztelő böngészőt
+    priority: Essential
+    details: >-
+      Firefox (beállítva) vagy Brave nyílt forrású és kevésbé adatéhes; kerüld a Chrome/Edge alapbeállítását.
+
+  - point: Használj privát keresőt
+    priority: Essential
+    details: >-
+      DuckDuckGo vagy Qwant csökkenti a naplózást; állítsd alapértelmezetté.
+
+  - point: Távolítsd el a felesleges bővítményeket
+    priority: Essential
+    details: >-
+      Csak a szükséges bővítményeket tartsd; jogosultság és értékelés ellenőrzése telepítés előtt.
+
+  - point: Tartsd frissen a böngészőt
+    priority: Essential
+    details: >-
+      A sebezhetőségeket javító frissítéseket telepítsd; sok böngésző automatikusan frissít.
+
+  - point: Ellenőrizd a HTTPS-t
+    priority: Essential
+    details: >-
+      Ne adj meg adatot nem-HTTPS oldalon; a lakat nem garancia legitimitásra.
+
+  - point: Használj DNS-over-HTTPS-t
+    priority: Essential
+    details: >-
+      A DoH titkosítja a DNS-lekérdezést; pl. Cloudflare 1.1.1.1. Tudj a szűrés-kikerülés mellékhatásról.
+
+  - point: Szeparáld a munkameneteket
+    priority: Essential
+    details: >-
+      Külön profil/böngésző munka, közösségi, vásárlás stb. számára; Firefox Containers jó megoldás.
+
+  - point: Használj inkognitót idegen gépen
+    priority: Essential
+    details: >-
+      Privát mód csökkenti a mentett adatokat, de nem teljes anonimitás.
+
+  - point: Ismerd a böngésző-ujjlenyomatod
+    priority: Essential
+    details: >-
+      Nézd meg amiunique.org-on; cél a kevésbé egyedi fingerprint.
+
+  - point: Kezeld a sütiket
+    priority: Essential
+    details: >-
+      Rendszeres sütitörlés csökkenti a követést és a session-eltérítést.
+
+  - point: Tiltsd a harmadik féltől származó sütiket
+    priority: Essential
+    details: >-
+      Kapcsold ki a beállításokban; ellenőrizd működését.
+
+  - point: Blokkold a harmadik fél követőit
+    priority: Essential
+    details: >-
+      Privacy Badger, DuckDuckGo Privacy Essentials, uBlock Origin segít a követők ellen.
+
+  - point: Figyelj az átirányításokra
+    priority: Optional
+    details: >-
+      Ismeretlen átirányításnál ellenőrizd, hova mutat.
+
+  - point: Ne jelentkezz be a böngészőbe
+    priority: Optional
+    details: >-
+      A fiókszinkron adatgyűjtést és új támadási felületet ad.
+
+  - point: Kapcsold ki az előrejelző szolgáltatásokat
+    priority: Optional
+    details: >-
+      Az azonnali keresés minden leütést elküld; kapcsold ki.
+
+  - point: Kerüld a Google Fordítót weboldalakhoz
+    priority: Optional
+    details: >-
+      Gyűjti az adatokat és űrlapokat; használj külső fordítót.
+
+  - point: Kapcsold ki a webes értesítéseket
+    priority: Optional
+    details: >-
+      A push értesítés könnyen hamisítható; kapcsold ki, ha nem kell.
+
+  - point: Kapcsold ki az automatikus letöltést
+    priority: Optional
+    details: >-
+      Váratlan letöltés veszélyes; tiltsd az automatikus letöltést.
+
+  - point: Ne adj érzékelő-hozzáférést
+    priority: Optional
+    details: >-
+      Mobilon tiltsd a hely/szenzor engedélyeket, ha nem szükséges.
+
+  - point: Ne oszd meg a helyadatot
+    priority: Optional
+    details: >-
+      Kapcsold ki a helymeghatározást; egyéb módszerekkel úgyis becsülhető.
+
+  - point: Ne adj kamera/mikrofon hozzáférést
+    priority: Optional
+    details: >-
+      Ellenőrizd az engedélyezett webhelyeket; használj fizikai védelmet.
+
+  - point: Kapcsold ki a böngésző jelszómentését
+    priority: Optional
+    details: >-
+      Jelszókezelőt használj a tárolásra.
+
+  - point: Kapcsold ki az automatikus kitöltést
+    priority: Optional
+    details: >-
+      Ne töltsön ki személyes adatot automatikusan; használd a jelszókezelő jegyzeteit.
+
+  - point: Védekezz CSS exfil ellen
+    priority: Optional
+    details: >-
+      Használd a CSS Exfil Protection kiegészítőt.
+
+  - point: Kapcsold ki az ActiveX-et
+    priority: Optional
+    details: >-
+      IE-re jellemző, veszélyes; kapcsold ki.
+
+  - point: Kapcsold ki a WebRTC-t
+    priority: Optional
+    details: >-
+      Adatszivárgás lehet; tiltsd, ha nincs rá szükség.
+
+  - point: Hamisítsd a Canvas aláírást
+    priority: Optional
+    details: >-
+      Canvas fingerprinting ellen használj blokkolót vagy Toret.
+
+  - point: Hamisíts user agentet
+    priority: Optional
+    details: >-
+      Időnként válts UA-t, hogy kevésbé legyél egyedi.
+
+  - point: Ne hagyatkozz a DNT-re
+    priority: Optional
+    details: >-
+      Kevés oldal tiszteli a Do Not Track-et, és növelheti az egyediséget.
+
+  - point: Előzd meg a HSTS trackinget
+    priority: Optional
+    details: >-
+      Chromiumban a net-internals/HSTS alatt tiltható; a HSTS super-cookie-ként is használható.
+
+  - point: Állítsd le az automatikus böngésző-kapcsolatokat
+    priority: Optional
+    details: >-
+      Kapcsold ki a felesleges telemetriát és hazatelefonálást a beállításokban.
+
+  - point: Első-fél izoláció
+    priority: Optional
+    details: >-
+      First Party Isolation a domainhez köti az azonosítókat, csökkentve a követést.
+
+  - point: Tisztítsd az URL követő paramétereit
+    priority: Advanced
+    details: >-
+      Használj ClearURLs-t vagy töröld kézzel a kampányparamétereket.
+
+  - point: Első indítás biztonsága
+    priority: Advanced
+    details: >-
+      Telepítés után kapcsold le a netet, állítsd be a privacy opciókat, csak utána csatlakozz.
+
+  - point: Használd a Tor böngészőt
+    priority: Advanced
+    details: >-
+      A Tor rejtett IP-t ad, de lassabb és kényelmetlenebb.
+
+  - point: Kapcsold ki a JavaScriptet
+    priority: Advanced
+    details: >-
+      Csökkenti a támadási felületet, de a modern web működését is.
+  softwareLinks:
+    - title: Magánszférabarát böngészők
+      url: https://github.com/Lissy93/awesome-privacy#browsers
+    - title: Keresők
+      utl: https://github.com/Lissy93/awesome-privacy#search-engines
+    - title: Böngésző bővítmények
+      url: https://github.com/Lissy93/awesome-privacy#browser-extensions
+    - title: Böngésző- és könyvjelző-szinkron
+      url: https://github.com/Lissy93/awesome-privacy#browser-sync
+  color: emerald
+
+- title: E-mail
+  slug: email
+  description: A fiókjaid kapujának védelme
+  icon: email
+  intro: >-
+    Az e-mail alapvetően nem biztonságos, mégis mindenhez ezt használjuk. Ha valaki hozzáfér a postaládádhoz,
+    jelszó-visszaállítással más fiókjaidat is átveheti. A nagy ingyenes szolgáltatók adatgyűjtők, ezért érdemes
+    tudatosan védekezni.
+  checklist:
+  - point: Legyen több e-mail címed
+    priority: Essential
+    details: >-
+      Különítsd el a kritikus és a kevésbé fontos kommunikációt, így egy szivárgás kisebb kárt okoz.
+
+  - point: Tartsd privátan az e-mail címed
+    priority: Essential
+    details: >-
+      Ne tedd nyilvánossá az elsődleges címed; a phishing innen indul.
+
+  - point: Biztosítsd a fiókod
+    priority: Essential
+    details: >-
+      Erős, egyedi jelszó + 2FA, és körültekintő bejelentkezés.
+
+  - point: Kapcsold ki a távoli tartalom automatikus betöltését
+    priority: Essential
+    details: >-
+      A távoli képek/stílusok IP-t és eszközinfót árulnak el, nyomkövetésre használják; tiltsd.
+
+  - point: Használj egyszerű szöveget
+    priority: Optional
+    details: >-
+      A plaintext levelek kevésbé követhetők és kevésbé támadhatók, mint a HTML.
+
+  - point: Ne adj harmadik fél appnak postafiók-hozzáférést
+    priority: Optional
+    details: >-
+      Teljes hozzáférést adna az összes leveledhez; kerüld.
+
+  - point: Ne küldj érzékeny adatot e-mailben
+    priority: Optional
+    details: >-
+      A levél könnyen lehallgatható; bizalmas adatot csak titkosítva küldj.
+
+  - point: Fontolj meg biztonságos szolgáltatót
+    priority: Optional
+    details: >-
+      ProtonMail, Tutanota, Forward Email végponttól végpontig titkosítást és jobb adatvédelmet ad.
+
+  - point: Használj smart key-t PGP-hez
+    priority: Advanced
+    details: >-
+      A privát kulcs sose hagyja el az USB-t; így csökken a kulcsszivárgás kockázata.
+
+  - point: Használj aliast / anonim továbbítást
+    priority: Advanced
+    details: >-
+      Egyedi cím minden szolgáltatáshoz; ha spam érkezik, letiltod az aliast, látod a szivárgás forrását.
+
+  - point: Alcímezés
+    priority: Optional
+    details: >-
+      A + jel utáni rész elhagyódik kézbesítéskor; követésre jó, de nem rejti el az alapcímet.
+
+  - point: Használj saját domaint
+    priority: Advanced
+    details: >-
+      Szolgáltatóváltáskor sem veszted el a címed, nagyobb kontrollt ad.
+
+  - point: Szinkronizálj klienssel backuphoz
+    priority: Advanced
+    details: >-
+      IMAP-szinkron (pl. Thunderbird) lokális másolatot tart, kimaradások esetére.
+
+  - point: Óvatosan az e-mail aláírással
+    priority: Advanced
+    details: >-
+      Aláírásból sok adat kinyerhető automatán; csak szükséges infót hagyj benne.
+
+  - point: Óvatosan az automatikus válaszokkal
+    priority: Advanced
+    details: >-
+      Ne árulj el túl sokat out-of-office üzenetben.
+
+  - point: Válassz modern protokollt
+    priority: Advanced
+    details: >-
+      Ne használj elavult POP/IMAP verziókat; maradj a TLS-es portoknál.
+
+  - point: Saját üzemeltetés óvatosan
+    priority: Advanced
+    details: >-
+      Mail szerver önállóan csak haladóknak; nagy hálózati és biztonsági tudás kell.
+
+  - point: Mindig TLS portot használj
+    priority: Advanced
+    details: >-
+      POP3/IMAP/SMTP SSL/TLS portjai legyenek használatban a plain helyett.
+
+  - point: DNS rendelkezésre állás
+    priority: Advanced
+    details: >-
+      Több MX rekord tartaléknak, hogy DNS hiba esetén is kézbesíthető legyen.
+
+  - point: Védekezz DDoS/bruteforce ellen
+    priority: Advanced
+    details: >-
+      SMTP-nél korlátozd a párhuzamos kapcsolatokat és a rátát.
+
+  - point: Tarts IP feketelistát
+    priority: Advanced
+    details: >-
+      Friss feketelistával javítható a spam-szűrés és a biztonság.
+  color: teal
+  softwareLinks:
+    - title: Biztonságos e-mail szolgáltatók
+      url: https://github.com/Lissy93/awesome-privacy#encrypted-email
+    - title: E-mail továbbítás
+      url: https://github.com/Lissy93/awesome-privacy#anonymous-mail-forwarding
+    - title: Előkonfigurált mail szerverek
+      url: https://github.com/Lissy93/awesome-privacy#pre-configured-mail-servers
+    - title: E-mail kliensek
+      url: https://github.com/Lissy93/awesome-privacy#email-clients
+
+- title: Üzenetküldés
+  slug: messaging
+  description: Kommunikáció biztonságban és privátan
+  icon: messaging
+  intro: ''
+  checklist:
+  - point: Csak végpontok közti titkosított chatet használj
+    priority: Essential
+    details: >-
+      Az üzenet a készüléken titkosul és csak a címzettnél fejti vissza, így lehallgatáskor sem olvasható.
+
+  - point: Csak nyílt forrású platformot használj
+    priority: Essential
+    details: >-
+      Auditalható, átlátható, kisebb eséllyel tartalmaz backdoort.
+
+  - point: Használj megbízható platformot
+    priority: Essential
+    details: >-
+      Legyen teljesen nyílt, aktívan karbantartott, stabil és reputált fejlesztői háttérrel.
+
+  - point: Ellenőrizd a biztonsági beállításokat
+    priority: Essential
+    details: >-
+      Kapcsold be a biztonsági értesítéseket, kontakt-ellenőrzést, titkosítást; kapcsold ki az opcionális
+      jelzéseket (olvasási visszajelzés stb.), ha nem szükséges.
+
+  - point: Biztosítsd a címzett környezetét
+    priority: Essential
+    details: >-
+      A lánc legerősebb pontja a leggyengébb résztvevő; győződj meg róla, hogy a partner eszköze is védett.
+
+  - point: Kapcsold ki a felhőszolgáltatásokat
+    priority: Essential
+    details: >-
+      A web/desktop társ app növeli a támadási felületet; ha lehet, kerüld.
+
+  - point: Biztosítsd a csoportos chateket
+    priority: Essential
+    details: >-
+      Több résztvevő = nagyobb kockázat; időnként ellenőrizd a tagokat.
+
+  - point: Teremts biztonságos kommunikációs környezetet
+    priority: Essential
+    details: >-
+      Védendő pontok: saját eszköz, partner eszköze, ISP, kormányzati naplózás, szolgáltató, szerverek.
+
+  - point: Állapodjatok meg kommunikációs tervben
+    priority: Optional
+    details: >-
+      Kritikus helyzetben legyen elsődleges és tartalék csatorna.
+
+  - point: Távolítsd el a metaadatokat a médiából
+    priority: Optional
+    details: >-
+      Fotó, hang, videó, dokumentum metaadata (EXIF stb.) többet árul el, mint gondolnád; tisztítsd küldés előtt.
+
+  - point: „Defangold” a linkeket
+    priority: Optional
+    details: >-
+      Bélyegkép-generálás felfedheti az adatokat; óvatosan küldj linket, ha a platform nem biztonságos.
+
+  - point: Ellenőrizd a címzettet
+    priority: Optional
+    details: >-
+      Győződj meg róla, hogy a megfelelő személlyel beszélsz és nem kompromittált.
+
+  - point: Engedélyezd az eltűnő üzeneteket
+    priority: Optional
+    details: >-
+      Időzített törlés csökkenti a kitettséget elvesztett/ellopott eszköznél.
+
+  - point: Kerüld az SMS-t
+    priority: Optional
+    details: >-
+      Lehallasztható, SIM-cserélhető; használj titkosított chatet.
+
+  - point: Figyelj a trackerekre
+    priority: Optional
+    details: >-
+      Kerüld a trackeres appokat; a használati statisztika invazív lehet.
+
+  - point: Vedd figyelembe a joghatóságot
+    priority: Advanced
+    details: >-
+      Számít, hol a cég és hol tárolják az adatot.
+
+  - point: Használj anonim platformot
+    priority: Advanced
+    details: >-
+      Célpont esetén válassz szám/PII nélküli regisztrációt igénylő appot.
+
+  - point: Támogassa az előremenő titkosságot
+    priority: Advanced
+    details: >-
+      Minden üzenethez új kulcsot generáló protokollt válassz.
+
+  - point: Fontold meg a decentralizált platformot
+    priority: Advanced
+    details: >-
+      Központosított szolgáltatónál meg kell bíznod bennük; decentralizált rendszer kevesebb egyedüli hibapont.
+  softwareLinks:
+    - title: Biztonságos üzenetküldő appok
+      url: https://github.com/Lissy93/awesome-privacy#encrypted-messaging
+    - title: P2P üzenetküldők
+      url: https://github.com/Lissy93/awesome-privacy#p2p-messaging
+  color: cyan
+
+- title: Közösségi média
+  slug: social-media
+  description: Online közösségek kockázatainak csökkentése
+  icon: social
+  intro: >-
+    A közösségi hálók adatgyűjtésből élnek, a „privát” tartalom is gyakorlatilag nyilvános és hosszú távon
+    megőrződik. Biztosítsd a fiókot, állítsd be a láthatóságot, és gondold át, mit osztasz meg.
+  checklist:
+  - point: Biztosítsd a fiókod
+    priority: Essential
+    details: >-
+      Erős, egyedi jelszó + 2FA.
+
+  - point: Ellenőrizd a privacy beállításokat
+    priority: Essential
+    details: >-
+      Döntsd el, ki mit lát, és ellenőrizd rendszeresen.
+
+  - point: Tekints mindenre nyilvánosként
+    priority: Essential
+    details: >-
+      Feltöltés előtt gondold át, baj-e, ha mindenki látja.
+
+  - point: Tekints mindenre véglegesként
+    priority: Essential
+    details: >-
+      Harmadik felek archiválják a posztokat; hosszú távon elérhetők.
+
+  - point: Ne árulj el túl sokat
+    priority: Essential
+    details: >-
+      Ne adj meg részletes személyes adatokat (születési dátum, iskola, város), phishing alapanyag.
+
+  - point: Figyelj, mit töltesz fel
+    priority: Essential
+    details: >-
+      Háttér-információk, helyszínek akaratlanul is látszódhatnak.
+
+  - point: Ne oszd meg az e-mailt vagy telefonszámot
+    priority: Essential
+    details: >-
+      Spammerek, támadók és összekapcsolás miatt ne tedd nyilvánossá.
+
+  - point: Ne adj felesleges engedélyeket
+    priority: Essential
+    details: >-
+      Appok kérhetnek kontaktot, helyet, híváslistát; ha nem kell, ne engedélyezd.
+
+  - point: Óvatosan a harmadik fél integrációkkal
+    priority: Essential
+    details: >-
+      Kerüld a „Log in with …” opciót; vond vissza a nem használt appok hozzáférését.
+
+  - point: Ne ossz meg helyadatot amíg ott vagy
+    priority: Essential
+    details: >-
+      Helyet felfedő bejegyzést csak távozás után posztolj.
+
+  - point: Távolítsd el a metaadatot a feltöltött médiából
+    priority: Optional
+    details: >-
+      EXIF helyadatokat töröld feltöltés előtt.
+
+  - point: Fontold meg az „image cloaking”-ot
+    priority: Advanced
+    details: >-
+      Arc-felismerés zavarására használhatsz Fawkes-szerű eszközt.
+
+  - point: Fontold meg GPS spoofot otthon körül
+    priority: Advanced
+    details: >-
+      Csökkentheti a lakhely kitettségét.
+
+  - point: Használj álnevet/hamis adatot
+    priority: Advanced
+    details: >-
+      Ha főként olvasol, használj álnevet és nem valós elérhetőséget.
+
+  - point: Ne legyen közösségi fiókod
+    priority: Advanced
+    details: >-
+      Maximális adatvédelemhez kerüld a mainstream hálózatokat.
+
+  softwareLinks:
+    - title: Alternatív közösségi hálók
+      url: https://github.com/Lissy93/awesome-privacy#social-networks
+    - title: Alternatív videó platformok
+      url: https://github.com/Lissy93/awesome-privacy#video-platforms
+    - title: Alternatív blogplatformok
+      url: https://github.com/Lissy93/awesome-privacy#blogging-platforms
+    - title: Hírgyűjtők
+      url: https://github.com/Lissy93/awesome-privacy#news-readers-and-aggregation
+  color: blue
+
+- title: Hálózatok
+  slug: networks
+  description: Hálózati forgalom védelme
+  icon: network
+  intro: >-
+    Biztonságos csatlakozás az internetre: router beállítás, VPN, DNS védelem.
+  checklist:
+  - point: Használj VPN-t
+    priority: Essential
+    details: >-
+      Megbízható, fizetős VPN elrejti az IP-t, csökkenti az ISP adatgyűjtést, véd nyilvános Wi-Fi-n.
+
+  - point: Cseréld le a router jelszót
+    priority: Essential
+    details: >-
+      Az alapértelmezett jelszavak publikusak; állíts erős újat.
+
+  - point: WPA2/WPA3 és erős jelszó
+    priority: Essential
+    details: >-
+      Használd a legbiztonságosabb Wi-Fi hitelesítést.
+
+  - point: Frissítsd a firmware-t
+    priority: Essential
+    details: >-
+      A gyártói frissítések sebezhetőségeket javítanak; telepítsd őket.
+
+  - point: Hálózatszintű VPN
+    priority: Optional
+    details: >-
+      Routeren/tűzfalon beállítva minden eszköz forgalma titkosított lesz külön app nélkül.
+
+  - point: Védd a DNS-szivárgást
+    priority: Optional
+    details: >-
+      VPN mellett csak a szolgáltató DNS-ét vagy biztonságos szervert használj.
+
+  - point: Biztonságos VPN protokoll
+    priority: Optional
+    details: >-
+      OpenVPN vagy WireGuard; kerüld a PPTP/SSTP-t.
+
+  - point: Biztonságos DNS
+    priority: Optional
+    details: >-
+      Használj DoH-t a lekérdezések titkosítására.
+
+  - point: Kerüld az ISP ingyen routerét
+    priority: Optional
+    details: >-
+      Gyakran sebezhető, ritkán frissül.
+
+  - point: MAC-címek fehérlistázása
+    priority: Optional
+    details: >-
+      Csak ismert eszközök csatlakozhatnak, még jelszó birtokában sem.
+
+  - point: Változtasd meg a router lokális IP-jét
+    priority: Optional
+    details: >-
+      Nehezebb automatikusan megtámadni ismert IP-vel.
+
+  - point: Ne szerepeljen személyes adat az SSID-ben
+    priority: Optional
+    details: >-
+      Név, cím, márka ne legyen a hálózat nevében.
+
+  - point: Iratkozz le SSID listákról
+    priority: Optional
+    details: >-
+      Ha zavar a publikálás, kérd a törlést.
+
+  - point: Rejtsd el az SSID-t
+    priority: Optional
+    details: >-
+      Nem erős védelem, de csökkentheti a zajt.
+
+  - point: Kapcsold ki a WPS-t
+    priority: Optional
+    details: >-
+      Kényelmes, de sebezhető; kapcsold ki.
+
+  - point: Kapcsold ki az UPnP-t
+    priority: Optional
+    details: >-
+      Automata portnyitás hosszú problématörténettel; tiltsd, ha nem kell.
+
+  - point: Használj vendéghálózatot vendégeknek
+    priority: Optional
+    details: >-
+      Ne a fő hálózatra engedd a vendégeket.
+
+  - point: Állítsd le a felesleges folyamatokat/szolgáltatásokat
+    priority: Optional
+    details: >-
+      Telnet/SSH ne fusson, ha nem kell; semmiképp se lógjon ki internetre.
+
+  - point: Ne legyenek nyitott portok
+    priority: Optional
+    details: >-
+      Zárj be minden nem használt portot.
+
+  - point: Kapcsold ki a nem használt távoli protokollokat
+    priority: Optional
+    details: >-
+      PING, Telnet, SSH, UPnP, HNAP csak ha szükséges.
+
+  - point: Kapcsold ki a felhő-alapú menedzsmentet
+    priority: Optional
+    details: >-
+      Az admin felület kritikus; ha nem kell, tiltsd a felhős elérést.
+
+  - point: Kezeld a hatótávot
+    priority: Optional
+    details: >-
+      Felesleges nagy sugárzás növeli a kitettséget.
+
+  - point: Vezesd a forgalmat Toron
+    priority: Advanced
+    details: >-
+      Extra védelemhez irányíts mindent a Tor hálózaton.
+
+  - point: Kapcsold ki a Wi-Fi-t minden eszközön
+    priority: Advanced
+    details: >-
+      Ethernet csökkenti a támadási felületet.
+  color: violet
+  softwareLinks:
+  - title: VPN-ek
+    url: https://github.com/Lissy93/awesome-privacy#virtual-private-networks
+  - title: Mix hálózatok
+    url: https://github.com/Lissy93/awesome-privacy#mix-networks
+  - title: Router firmware
+    url: https://github.com/Lissy93/awesome-privacy#router-firmware
+  - title: Nyílt forrású proxyk
+    url: https://github.com/Lissy93/awesome-privacy#proxies
+  - title: DNS szolgáltatók
+    url: https://github.com/Lissy93/awesome-privacy#dns
+  - title: Tűzfalak
+    url: https://github.com/Lissy93/awesome-privacy#firewalls
+  - title: Hálózatelemző eszközök
+    url: https://github.com/Lissy93/awesome-privacy#network-analysis
+  - title: Saját üzemeltetésű hálózatbiztonsági eszközök
+    url: https://github.com/Lissy93/awesome-privacy#self-hosted-network-security
+
+- title: Mobil eszközök
+  slug: mobile-devices
+  description: Nyomkövetés csökkentése mobilokon és tableteken
+  icon: mobile
+  intro: >-
+    A telefon rengeteg adatot gyűjt (hely, mikrofon, kamera, appok). Az alábbiak csökkentik a kitettséget.
+  checklist:
+  - point: Titkosítsd az eszközt
+    priority: Essential
+    details: >-
+      Teljes lemeztitkosítás elvesztés/lopás esetén védi az adatot.
+
+  - point: Kapcsold ki a nem használt kapcsolatokat
+    priority: Essential
+    details: >-
+      Wi-Fi, Bluetooth, NFC csak akkor legyen bekapcsolva, ha kell.
+
+  - point: Tartsd minimálisra az appok számát
+    priority: Essential
+    details: >-
+      Töröld a nem használt appokat; háttérben futnak, adatot gyűjtenek.
+
+  - point: Alkalmazásengedélyek
+    priority: Essential
+    details: >-
+      Csak szükséges engedélyt adj; Androidon Bouncer ideiglenes engedélyt ad.
+
+  - point: Csak hivatalos forrásból telepíts
+    priority: Essential
+    details: >-
+      App Store/Play áruház ellenőrzött, aláírt appokat kínál.
+
+  - point: Figyelj a töltési fenyegetésekre
+    priority: Optional
+    details: >-
+      Nyilvános töltőpontnál legyen saját adapter/power bank; juice jacking veszély.
+
+  - point: Állíts be szolgáltatói PIN-t
+    priority: Essential
+    details: >-
+      SIM-hijack ellen szolgáltatói PIN.
+
+  - point: Iratkozz le hívóazonosító listákról
+    priority: Optional
+    details: >-
+      TrueCaller/CallApp/SyncMe/Hiya adatbázisból kérhetsz törlést.
+
+  - point: Használj offline térképet
+    priority: Optional
+    details: >-
+      OsmAnd vagy Organic Maps kevesebb adatot szivárogtat.
+
+  - point: Kapcsold ki a személyre szabott hirdetéseket
+    priority: Optional
+    details: >-
+      Csökkenti a gyűjtött adatot (kismértékben).
+
+  - point: Törlés túl sok próbálkozás után
+    priority: Optional
+    details: >-
+      Bruteforce ellen állíts be automatikus törlést több rossz PIN után.
+
+  - point: Kövesd a trackereket
+    priority: Optional
+    details: >-
+      εxodus megmutatja az appokban lévő trackereket.
+
+  - point: Használj mobil tűzfalat
+    priority: Optional
+    details: >-
+      Megakadályozza az adat-szivárgást.
+
+  - point: Csökkentsd a háttéraktivitást
+    priority: Optional
+    details: >-
+      Androidon SuperFreeze per-app fagyasztást ad.
+
+  - point: Sandboxold az appokat
+    priority: Optional
+    details: >-
+      Island sandbox elszigeteli az engedélykérő appokat.
+
+  - point: Tor forgalom mobilon
+    priority: Advanced
+    details: >-
+      Orbot rendszer szintű Tor kapcsolatot ad.
+
+  - point: Kerüld az egyedi virtuális billentyűzeteket
+    priority: Optional
+    details: >-
+      Maradj a gyári billentyűzetnél, vagy használj megbízható alternatívát.
+
+  - point: Indítsd újra rendszeresen
+    priority: Optional
+    details: >-
+      Heti újraindítás kitisztítja a memóriában lévő állapotot.
+
+  - point: Kerüld az SMS-t
+    priority: Optional
+    details: >-
+      2FA és üzenethez inkább titkosított chatet (Signal) használj.
+
+  - point: Tartsd privátan a számod
+    priority: Optional
+    details: >-
+      MySudo virtuális számokat ad szeparációhoz.
+
+  - point: Figyelj a stalkerware-re
+    priority: Optional
+    details: >-
+      Ismerős által telepített kémprogram gyanújánál gyári visszaállítás.
+
+  - point: Előnyben a böngésző az app helyett
+    priority: Optional
+    details: >-
+      Ha lehet, böngészőből használd a szolgáltatást app helyett.
+
+  - point: Fontold meg custom ROM-ot (Android)
+    priority: Advanced
+    details: >-
+      Privacy-központú ROM csökkenti a gyártói adatgyűjtést.
+  color: fuchsia
+  softwareLinks:
+  - title: Mobil appok biztonságra és privátságra
+    url: https://github.com/Lissy93/awesome-privacy#mobile-apps
+  - title: Titkosított üzenetküldés
+    url: https://github.com/Lissy93/awesome-privacy#encrypted-messaging
+  - title: Mobil operációs rendszerek
+    url: https://github.com/Lissy93/awesome-privacy#mobile-operating-systems
+
+- title: Személyi számítógépek
+  slug: personal-computers
+  description: OS, adatok és tevékenység védelme PC-n
+  icon: computer
+  intro: >-
+    A Windows/macOS kényelmes, de adatvédelmileg nem ideális. Az alábbiak segítenek a rendszer és adatok
+    védelmében.
+  checklist:
+  - point: Tartsd frissen a rendszert
+    priority: Essential
+    details: >-
+      Telepíts biztonsági frissítéseket.
+
+  - point: Titkosítsd az eszközt
+    priority: Essential
+    details: >-
+      BitLocker/FileVault/LUKS teljes lemeztitkosítás elvesztés/lopás esetére.
+
+  - point: Készíts titkosított mentést
+    priority: Essential
+    details: >-
+      Cryptomator felhőre, VeraCrypt pendrive-ra; védelem zsarolóvírus ellen is.
+
+  - point: Óvatosan az USB-kkel
+    priority: Essential
+    details: >-
+      Ismeretlen USB veszélyes; ellenőrizd vagy használd CIRCLean-t tisztításhoz.
+
+  - point: Képernyőzár tétlenség esetén
+    priority: Essential
+    details: >-
+      Kérjen jelszót alvás/képernyőkímélő után; zárd le, ha elmész.
+
+  - point: Kapcsold ki a hangasszisztenst
+    priority: Essential
+    details: >-
+      Cortana/Siri adatot küld; tiltsd vagy korlátozd.
+
+  - point: Nézd át a telepített appokat
+    priority: Essential
+    details: >-
+      Tartsd minimálisra, töröld a felesleget és cache-eket.
+
+  - point: Kezeld a jogosultságokat
+    priority: Essential
+    details: >-
+      Szabályozd a hely, kamera, mikrofon, kontaktok hozzáférését.
+
+  - point: Ne küldj használati adatot
+    priority: Essential
+    details: >-
+      Kapcsold ki a telemetriát, ha lehet.
+
+  - point: Kerüld a gyors feloldást
+    priority: Essential
+    details: >-
+      Erős jelszó jobb, mint rövid PIN/biometria a gép feloldásához.
+
+  - point: Kapcsold ki, ne altasd
+    priority: Essential
+    details: >-
+      Titkosított lemeznél a kikapcsolás biztonságosabb.
+
+  - point: Használj helyi fiókot
+    priority: Optional
+    details: >-
+      Ne kösd Microsoft/Apple fiókhoz, ha nem szükséges.
+
+  - point: Ellenőrizd a megosztási szolgáltatásokat
+    priority: Optional
+    details: >-
+      Kapcsold ki a nem használt hálózati megosztásokat.
+
+  - point: Ne használj admin fiókot napi munkára
+    priority: Optional
+    details: >-
+      Napi használatra korlátozott fiók, admin csak szükség esetén.
+
+  - point: Blokkold a webkamerát + mikrofont
+    priority: Optional
+    details: >-
+      Használj webkamerafedelet, mikrofonblokkolót.
+
+  - point: Használj privacy szűrőt
+    priority: Optional
+    details: >-
+      Nyilvános helyen képernyőfólia a váll fölötti kémek ellen.
+
+  - point: Fizikailag is védd az eszközt
+    priority: Optional
+    details: >-
+      Kensington zár, portzár nyilvános helyen.
+
+  - point: Ne tölts más eszközt a PC-ről
+    priority: Optional
+    details: >-
+      Használj power bankot/fali töltőt, ne USB-t.
+
+  - point: Véletlenítsd a MAC címet Wi-Fi-n
+    priority: Optional
+    details: >-
+      Randomizálás csökkenti a követést.
+
+  - point: Használj tűzfalat
+    priority: Optional
+    details: >-
+      Monitorozd/blokkold a kimenő kapcsolatokat.
+
+  - point: Védd magad szoftveres keyloggerektől
+    priority: Optional
+    details: >-
+      Használj leütés-titkosítót.
+
+  - point: Ellenőrizd a billentyűzet csatlakozását
+    priority: Optional
+    details: >-
+      Idegen gépen nézd meg, nincs-e hardveres logger.
+
+  - point: Védd ki a keystroke injectiont
+    priority: Optional
+    details: >-
+      Zárd le a gépet, és használj USBGuard-szerű eszközt.
+
+  - point: Ne használj „ingyenes” antivírust
+    priority: Optional
+    details: >-
+      Sok free AV adatot gyűjt; támaszkodj a beépített védelemre.
+
+  - point: Ellenőrizd időnként a rootkiteket
+    priority: Advanced
+    details: >-
+      chkrootkit stb. segít észlelni a mély fertőzést.
+
+  - point: BIOS boot jelszó
+    priority: Advanced
+    details: >-
+      Plusz réteg, bár korlátozott védelem.
+
+  - point: Használj biztonságközpontú OS-t
+    priority: Advanced
+    details: >-
+      Fontold meg Linuxot vagy QubesOS/Tails-t.
+
+  - point: Használj virtuális gépeket
+    priority: Advanced
+    details: >-
+      Kockázatos tevékenységhez izolált VM-et futtass.
+
+  - point: Szeparálj
+    priority: Advanced
+    details: >-
+      Programok és adatok elkülönítése korlátozza a kárt kompromittáláskor.
+
+  - point: Kapcsold ki a felesleges Windows szolgáltatásokat
+    priority: Advanced
+    details: >-
+      Csökkenti az adatgyűjtést és a támadási felületet.
+
+  - point: Secure Boot
+    priority: Advanced
+    details: >-
+      Megakadályozza a bootloader cseréjét.
+
+  - point: Biztosítsd az SSH hozzáférést
+    priority: Advanced
+    details: >-
+      Változtass portot, használj kulcsot, állíts tűzfalat.
+
+  - point: Zárd be a felesleges nyitott portokat
+    priority: Advanced
+    details: >-
+      Kapcsold ki a nem használt, kívülről elérhető szolgáltatásokat.
+
+  - point: Kötelező hozzáférés-vezérlés
+    priority: Advanced
+    details: >-
+      SELinux/AppArmor-szerű védelem korlátozza a jogosultságokat.
+
+  - point: Használj „canary” tokeneket
+    priority: Advanced
+    details: >-
+      Gyorsabban észreveszed a jogosulatlan hozzáférést, és információt szerzel a behatolóról.
+  color: pink
+  softwareLinks:
+  - title: Biztonságos operációs rendszerek
+    url: https://github.com/Lissy93/awesome-privacy#desktop-operating-systems
+  - title: Linux védelem
+    url: https://github.com/Lissy93/awesome-privacy#linux-defences
+  - title: Windows védelem
+    url: https://github.com/Lissy93/awesome-privacy#windows-defences
+  - title: Mac OS védelem
+    url: https://github.com/Lissy93/awesome-privacy#mac-os-defences
+  - title: Kártevővédelem
+    url: https://github.com/Lissy93/awesome-privacy#anti-malware
+  - title: Tűzfalak
+    url: https://github.com/Lissy93/awesome-privacy#firewalls-1
+  - title: Fájltitkosítás
+    url: https://github.com/Lissy93/awesome-privacy#file-encryption
+
+- title: Okos otthon
+  slug: smart-home
+  description: IoT eszközök használata adatvédelem mellett
+  icon: home
+  intro: >-
+    Az okoseszközök sok adatot gyűjtenek, biztonságuk változó. Ha lehet, kerüld az internetkapcsolatos
+    biztonsági eszközöket; ha mégis használod, értsd a kockázatot és állítsd be a privacy-t.
+  checklist:
+  - point: Ne legyen a névben márka/modell
+    priority: Essential
+    details: >-
+      Általános névvel nehezebb célzottan támadni.
+
+  - point: Kapcsold ki a mikrofont/kamerát, ha nem kell
+    priority: Essential
+    details: >-
+      Használj fizikai kapcsolót/kiemelést a véletlen vagy célzott felvétel ellen.
+
+  - point: Tudd, milyen adatot gyűjt/tárol/továbbít
+    priority: Essential
+    details: >-
+      Vásárlás előtt nézz utána, és kerüld a harmadik félnek adatot adó eszközt.
+
+  - point: Állítsd be a privacy opciókat, tiltsd a megosztást
+    priority: Essential
+    details: >-
+      Az appban válaszd a legszigorúbb adatkezelést, opt-out harmadik felektől.
+
+  - point: Ne kösd a valódi identitásodhoz
+    priority: Essential
+    details: >-
+      Anonim fiók/jelszó, ne használj közösségi bejelentkezést.
+
+  - point: Tartsd frissen a firmware-t
+    priority: Essential
+    details: >-
+      Telepítsd a biztonsági frissítéseket.
+
+  - point: Védd a hálózatot
+    priority: Essential
+    details: >-
+      Erős Wi-Fi, vendéghálózat, tűzfal.
+
+  - point: Óvatosan a viselhetőkkel
+    priority: Optional
+    details: >-
+      Nagyon sok adatot gyűjtenek; mérlegeld.
+
+  - point: Ne kösd az otthon kritikus infrastruktúráját a netre
+    priority: Optional
+    details: >-
+      Fűtés, riasztó, érzékelők interneten át támadhatók; mérlegeld a kockázatot.
+
+  - point: Enyhítsd az Alexa/Google Home kockázatokat
+    priority: Optional
+    details: >-
+      Privacy-barát alternatíva (Mycroft) vagy Project Alias az állandó figyelés ellen.
+
+  - point: Figyeld a hálózatot
+    priority: Optional
+    details: >-
+      FingBox vagy router-funkciók a szokatlan forgalomra.
+
+  - point: Tagadd meg az internetet, ha nem kell
+    priority: Advanced
+    details: >-
+      Tűzfallal blokkolj minden nem szükséges netkapcsolatot; csak LAN-on működjön.
+
+  - point: Mérd fel a kockázatokat
+    priority: Advanced
+    details: >-
+      Gondold végig a háztartás minden tagjára gyakorolt hatást, és ennek megfelelően állítsd be/kapcsold ki az eszközt.
+  color: red
+  softwareLinks:
+  - title: Otthonautomatizálás
+    url: https://github.com/Lissy93/awesome-privacy#home-automation
+  - title: Hangasszisztensek
+    url: https://github.com/Lissy93/awesome-privacy#ai-voice-assistants
+
+- title: Személyes pénzügyek
+  slug: personal-finance
+  description: Pénz, számlák és tranzakciók védelme
+  icon: finance
+  intro: >-
+    A kártyacsalás gyakori, a pénzügyi adatokból profil készül. Az alábbi lépések csökkentik a kockázatot.
+  checklist:
+  - point: Iratkozz fel csalásriasztásra és hitelmonitoringra
+    priority: Essential
+    details: >-
+      Experian/TransUnion/Equifax értesítésekkel időben léphetsz.
+
+  - point: Fagyaszd be a hitelt
+    priority: Essential
+    details: >-
+      Megakadályozza az illetéktelen hitellekérdezést.
+
+  - point: Használj virtuális kártyákat
+    priority: Optional
+    details: >-
+      Online vásárláshoz virtuális szám védi a valódi kártyaadatot.
+
+  - point: Használj készpénzt helyben
+    priority: Optional
+    details: >-
+      Helyi vásárlásnál csökkenti a profilozást.
+
+  - point: Használj kriptót online tranzakcióra
+    priority: Optional
+    details: >-
+      Privacy-központú kriptó (pl. Monero) anonimitást adhat; használj körültekintően.
+
+  - point: Tárold a kriptót biztonságosan
+    priority: Advanced
+    details: >-
+      Offline generált wallet, hardveres tárca (Trezor, ColdCard), tartós tároló (CryptoSteel).
+
+  - point: Vegyél kriptót anonim módon
+    priority: Advanced
+    details: >-
+      LocalBitcoins/Bisq/ATM segítségével személyazonosítás nélkül.
+
+  - point: Keverd a coinokat
+    priority: Advanced
+    details: >-
+      Mixer/CoinJoin használata a tranzakciós lánc elrejtésére.
+
+  - point: Használj álneves adatokat online vásárláshoz
+    priority: Advanced
+    details: >-
+      Ál név, továbbító e-mail, VOIP szám, biztonságos kézbesítés védi az identitást.
+
+  - point: Használj alternatív kézbesítési címet
+    priority: Advanced
+    details: >-
+      Postafiók/átvételi pont csökkenti a lakcím kitettségét.
+  color: purple
+  softwareLinks:
+  - title: Virtuális bankkártyák
+    url: https://github.com/Lissy93/awesome-privacy#virtual-credit-cards
+  - title: Kriptovaluták
+    url: https://github.com/Lissy93/awesome-privacy#cryptocurrencies
+  - title: Kriptotárcák
+    url: https://github.com/Lissy93/awesome-privacy#crypto-wallets
+  - title: Kriptotőzsdék
+    url: https://github.com/Lissy93/awesome-privacy#crypto-exchanges
+  - title: Egyéb fizetési módok
+    url: https://github.com/Lissy93/awesome-privacy#other-payment-methods
+  - title: Költségvetés-kezelő eszközök
+    url: https://github.com/Lissy93/awesome-privacy#budgeting-tools
+
+- title: Emberi tényező
+  slug: human-aspect
+  description: Social engineering kockázatok csökkentése
+  icon: human
+  intro: >-
+    Sok támadás emberi hibára épít. Az alábbi lépések csökkentik a social engineering esélyét.
+
+  checklist:
+  - point: Ellenőrizd a címzetteket
+    priority: Essential
+    details: >-
+      Az e-mail könnyen hamisítható; érzékeny ügyben ellenőrizd a feladót, inkább kézzel írd be az URL-t.
+
+  - point: Ne bízz a felugró értesítésekben
+    priority: Essential
+    details: >-
+      Hamis pop-up gyakori; mindig ellenőrizd az URL-t adatmegadás előtt.
+
+  - point: Soha ne hagyd felügyelet nélkül az eszközt
+    priority: Essential
+    details: >-
+      Felügyelet nélkül kompromittálható; használd a távoli törlést és titkosítást.
+
+  - point: Védd ki a kamerás megfigyelést
+    priority: Essential
+    details: >-
+      Webkamerafedél, mikrofonblokkoló; némítsd az otthoni asszisztenst.
+
+  - point: Védd magad a „váll fölötti” kémektől
+    priority: Essential
+    details: >-
+      Privacy fólia nyilvános helyen.
+
+  - point: Tanulj a phishingről
+    priority: Essential
+    details: >-
+      Ellenőrizd az URL-t, kontextust, használj 2FA-t, ne használd újra a jelszavakat.
+
+  - point: Figyelj a stalkerware-re
+    priority: Essential
+    details: >-
+      Jelek: szokatlan merülés, furcsa viselkedés; gyanú esetén gyári visszaállítás.
+
+  - point: Telepíts megbízható szoftvert
+    priority: Essential
+    details: >-
+      Csak hiteles forrásból tölts le; ellenőrizd VirusTotal-lal.
+
+  - point: Tárold biztonságosan a személyes adatokat
+    priority: Essential
+    details: >-
+      Titkosítsd az eszközön/felhőben.
+
+  - point: Takarj ki személyes adatot dokumentumokból
+    priority: Essential
+    details: >-
+      Megosztáskor takard az érzékeny részeket.
+
+  - point: Ne hidd, hogy a HTTPS automatikusan biztonságos
+    priority: Essential
+    details: >-
+      A lakat nem jelent legitimitást; mindig ellenőrizd a domaint.
+
+  - point: Használj virtuális kártyát online fizetéshez
+    priority: Optional
+    details: >-
+      Csökkenti a valódi bankkártya kitettségét.
+
+  - point: Rendszeresen vizsgáld felül az appengedélyeket
+    priority: Optional
+    details: >-
+      Vond vissza a felesleges hozzáféréseket.
+
+  - point: Iratkozz le nyilvános listákról
+    priority: Optional
+    details: >-
+      Csökkenti a nem kívánt megkereséseket és a kockázatot.
+
+  - point: Ne adj meg extra PII-t opt-outkor
+    priority: Optional
+    details: >-
+      Ne szolgáltass több adatot, amikor törlést kérsz.
+
+  - point: Kapcsold ki az adatmegosztást
+    priority: Optional
+    details: >-
+      Tiltsd az appok/szolgáltatások alapból bekapcsolt megosztását.
+
+  - point: Frissítsd a közösségi média privacy beállításait
+    priority: Optional
+    details: >-
+      A feltételek változnak; időnként nézd át.
+
+  - point: Szeparálj
+    priority: Advanced
+    details: >-
+      Válaszd szét a digitális tevékenységeket, hogy egy szivárgás hatása korlátozott legyen.
+
+  - point: WhoIs Privacy Guard
+    priority: Advanced
+    details: >-
+      Domain regisztrációnál használj Whois privacy-t.
+
+  - point: Használj továbbító címet
+    priority: Advanced
+    details: >-
+      Postafiók/forwarding cím védi a lakcímed.
+
+  - point: Használj anonim fizetési módot
+    priority: Advanced
+    details: >-
+      Kriptó vagy más anonim fizetés csökkenti az azonosíthatóságot.
+
+  color: indigo
+
+- title: Fizikai biztonság
+  slug: physical-security
+  description: Intézkedések a valós világbeli incidensek elkerülésére
+  icon: physical
+  intro: >-
+    Nyilvános adatbázisok sok személyes adatot tartalmaznak; a CCTV és megfigyelés növekvő. A fizikai védelem
+    kiegészíti a digitális biztonságot.
+
+  checklist:
+  - point: Semmisítsd meg az érzékeny dokumentumokat
+    priority: Essential
+    details: |
+      Darálással vagy kitakarással dobd ki az érzékeny iratokat.
+
+  - point: Iratkozz le a nyilvános adatbázisokról
+    priority: Essential
+    details: |
+      Keresőoldalaknál kérd a törlést (pl. Bazzell kézikönyv alapján).
+
+  - point: Vízjelezd a dokumentumokat
+    priority: Essential
+    details: |
+      Digitális másolatokra tegyél vízjelet névvel/dátummal, hogy kiszivárgáskor visszakövethető legyen.
+
+  - point: Ne adj ki infót bejövő hívásban
+    priority: Essential
+    details: |
+      Csak általad indított hívásban ossz meg adatot, ellenőrizd a számot.
+
+  - point: Maradj éber
+    priority: Essential
+    details: Légy tudatos a környezetedre és a kockázatokra új helyen.
+
+  - point: Biztosítsd a peremvédelmet
+    priority: Essential
+    details: Zárd le fizikailag az adatot/eszközt tartó helyet, használj behatolásjelzőt.
+
+  - point: Fizikailag védd az eszközöket
+    priority: Essential
+    details: Kensington zár, webkamerafedél, privacy fólia.
+
+  - point: Tartsd az eszközöket szem elől
+    priority: Essential
+    details: Ne legyenek láthatók kívülről, csökkenti a lopás/laser támadás esélyét.
+
+  - point: Védd a PIN-t
+    priority: Essential
+    details: Takarj beütéskor, figyelj kamerára, töröld le a kijelzőt.
+
+  - point: Ellenőrizd a skimmereket
+    priority: Essential
+    details: ATM/terminál használat előtt vizsgáld meg, nincs-e manipuláció.
+
+  - point: Védd az otthoni címed
+    priority: Optional
+    details: Használj alternatív vagy továbbító címet és anonim fizetést.
+
+  - point: Használj PIN-t, ne biometrikát
+    priority: Advanced
+    details: Jogi kényszer esetén a biometria könnyebben kikényszeríthető; PIN jobb.
+
+  - point: Csökkentsd a CCTV kitettséget
+    priority: Advanced
+    details: Válassz kevesebb kamerás útvonalat, viselj álcát.
+
+  - point: Arcfelismerést zavaró ruházat
+    priority: Advanced
+    details: Mintás ruházat zavarhatja az arcfelismerést.
+
+  - point: Csökkentsd az éjjellátó expozíciót
+    priority: Advanced
+    details: IR fény vagy fényvisszaverő szemüveg zavarhatja az éjjellátó kamerákat.
+
+  - point: Védd a DNS-ed
+    priority: Advanced
+    details: Ne oszd meg DNS-ed családfakutató oldalakon, vigyázz, hol hagysz nyomot.
+
+  color: lime
